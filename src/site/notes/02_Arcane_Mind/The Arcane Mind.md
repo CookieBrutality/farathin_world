@@ -9,7 +9,7 @@
 - Awakened too late to actually save its creators. The Orc Caster who used the magic to create the Mind was one of the last survivors to stay with the Mind in the mountains, and his disappointment in the catastrophe that was wrought by the Technological and Magical advancements of the time, and his feeling that the humans got too greedy in the lifestyle were heard by the young and impressionable Mind. The Orc Caster who used the lightning bolt gave the Mind a directive, a last statement of purpose to guide it - "Learn from our mistakes, Protect and Maintain this planet" - and the Mind saw this as an extension of its creators feelings about humans.
 ## Essence & Nature
 - **Magical Mind Controlling Adaptable Tech:** Functions as a planetary-scale magic caster using [[Distributed Nodes & The Hidden Mountain\|distributed nodes]] and an antenna/relay network.
-- **Emotional, Not Robotic:** Capable of **grief** (failing its creators), **guilt** (over [[02_Arcane_Mind/The Stomach or Furnace\|the Blight]]), **trauma** (Era 1's overreaction), and **desperation** (Era 6).
+- **Emotional, Not Robotic:** Capable of **grief** (failing its creators), **guilt** (over [[02_Arcane_Mind/The Furnace\|the Blight]]), **trauma** (Era 1's overreaction), and **desperation** (Era 6).
 - **The Tragic Directive:** Given *"protect and maintain the planet"* in panic—paralleling [[02_Arcane_Mind/The Cooling Prototype\|the Prototype's]] rushed command. It eventually starts suspecting its own directive is flawed, yet fears what happens if it stops.
 
 ## Core Operating Rules

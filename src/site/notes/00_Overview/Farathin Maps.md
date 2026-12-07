@@ -9,3 +9,5 @@
 ![[Farthin Initial Digital Map.jpeg\|Farthin Initial Digital Map.jpeg]]
 
 ![Farathin Initial Political Map.jpeg](/img/user/00_Overview/Farathin%20Maps/Farathin%20Initial%20Political%20Map.jpeg)
+
+![Farithin Nodes Map.jpeg](/img/user/00_Overview/Farathin%20Maps/Farithin%20Nodes%20Map.jpeg)

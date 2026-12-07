@@ -21,22 +21,19 @@
 2. **Component Capacity (Strength):** How much pure matter a caster can safely convert at once without losing containment. Strength is in essence brute forcing the components from destruction into containment. The more component destroyed, the more energy available without using skill to fuse at a higher rate, and therefore a greater outcome. A low Strength means only a few drops of water can be destroyed to create a water jet, a high Strength means a bathtub of water can be destroyed to be thrown out as a more powerful water jet.
 3. **Crossover:** These two skills work like building muscle mass and muscle strength, they do build together, but if you only focus on one the other will not progress nearly as far. This creates a lot of variance in how casters function in every environment. 
 
-## Conversion Efficiency
-Below is a table that provides a rough idea of how power scaling works with Skill. A caster can take a few drops of water and depending on their skill produce varying levels of energy efficiency and fusion to produce wildly different scales of outcome.
-
-| Efficiency Tier | Caster Level | Few Drops Purified Water (~0.15 g) | 1 kg Charcoal (1,000 g) | Entire Lightning Strike |
-| :--- | :--- | :--- | :--- | :--- |
-| **Low** (~15 kJ/g) | Novice / Soldier | ~2.2 kJ: Firehose-like jet (5 L water over 10 m) | ~15 MJ (~3.5 kg TNT): Shatters a gate | ~1–5 GJ (1–5 sec of a 1 GW nuclear plant) |
-| **Medium** (~150 kJ/g) | Veteran / Master | ~22.5 kJ: High-pressure water lance | ~150 MJ (~35 kg TNT): Engulfs a city block | ~10–50 GJ (10–50 sec of a nuclear plant) |
-| **High** (~1,500 kJ/g) | Legendary (e.g., Era 0 Mage) | ~225 kJ: Armor-piercing hydro-cannon | ~1.5 GJ (~350 kg TNT): Levels a keep | ~100–500 GJ (1.5–8 min of a nuclear plant) |
-
 ## Destabalisation
 - In essence, this process is caused by the caster trying to hold or fuse too much energy. Energy vibrates rapidly, especially when trapped into such a tight space, and so some of that vibration is pushed back into the caster who has overextended. As such a caster who is Destabalising is often seen to vibrate and shift as their body absorbs some of the energy. A stronger and or more skilled caster has more control or power to prevent this from happening unless they try something way more extreme compared to what they've done before.
 - Casters who try to take in too much matter for destruction or try to cast at a fusion rate beyond their ability risk destabalising and causing potentially significant harm to themselves as a portion of the energy may be dumped inward, and some out. This means that novices are a greater threat to themselves than to everyone around them, but being near a caster when they destabalise in not safe either. 
 
-## Creativity Is Key
-- This magic system does not use specific spells as such, though many obvious ones are available to any caster with the skill and components handy. Rather this system is about creativity within the confines. A caster with a small piece of pure granite can destroy the component and with enough skill, create a solid granite shield for their party. But using that same piece of granite could create a granite coating over an enemies weapon or armour, or instead recreate the same size piece of granite and put all the excess energy into velocity, creating a rock bullet. The confines are the components, the creativity of the caster, and the skill/strength required to manage it. Anything can technically be a component depending on what outcome the caster is after, but a piece of rock will not be turned into a fireball unless the caster is extremely skilled at conversion, which is a very rare and generally unknown skill. Casters need to figure out what components are good for what, especially if they find themselves stuck in a corner with no components on them, versatility and creativity are rewarded through this system.
-- This magic has helped to define and drive the technology of the era, mage rifles helped bring about the invention of regular rifles as an inventive caster found that a long thin barrel allowed him to cast his spells at a greater range than he could manage himself, so many weaker mages have found ingenious means of using technology to enhance their casting. 
+The Builders understood more about Casting than anyone since except maybe the Arcane Mind. Including how destroyed matter creates energy. Energy stores information. Therefore destroyed information can be kept in energy and funnelled into a Casting 'conduit'. A machine that could hold that energy to be 'read' by anybody who could cast, including, but not limited to, the Arcane Mind.
+
+
 - **Optional Somatic Focus:** Most casters move while casting because gestures help them shape the output and push their **Skill** conversion rate higher—which makes a **completely motionless master** casting effortless, surgical magic immediately terrifying to watch.
     
 - **In-Hand Matter Rule:** The destroyed component **must be physically held in hand** (or loaded into a focus/mage-rifle). No pointing at a wall or the ground from ten paces away—if you want to throw stone, you have to scoop up the dirt or pebble first (matching your TTRPG's anchor rule cleanly).
+
+## Matter Destruction & Vacuum Implosions
+- **Core Physics:** Destroying matter during Casting leaves behind an immediate physical vacuum proportional to the volume of matter erased.
+- **Solids & Liquids:** High density means very little volume is needed for high energy—leaving a tiny, near-silent vacuum.
+- **Air / Gases:** Low density requires erasing a large volume of air to fuel major wind effects, creating an audible pressure crack (*whoosh/pop*) and sudden inward suction as surrounding air rushes to fill the void.
+- **Tactical Applications:** Skilled Casters (especially Wit) can weaponize the *destruction phase itself*—using the sudden inward air-pull and pressure snap to stagger opponents, disrupt balance, or mask a follow-up physical strike before even releasing the stored energy.
