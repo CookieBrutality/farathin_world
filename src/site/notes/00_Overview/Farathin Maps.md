@@ -10,4 +10,4 @@
 
 ![Farathin Initial Political Map.jpeg](/img/user/00_Overview/Farathin%20Maps/Farathin%20Initial%20Political%20Map.jpeg)
 
-![Farithin Nodes Map.jpeg](/img/user/00_Overview/Farathin%20Maps/Farithin%20Nodes%20Map.jpeg)
+![Pasted image 20261211224227.png](/img/user/00_Overview/Farathin%20Maps/Pasted%20image%2020261211224227.png)
