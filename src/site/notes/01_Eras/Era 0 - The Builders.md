@@ -5,7 +5,7 @@
 # Era 0: The Builders
 
 ## Summary
-[[06_Peoples/The Builders (Era 0)\|The Builders]]—a hyper-advanced civilisation that deeply understood [[05_Magic/Matter-Destruction Magic System\|matter-to-energy conversion]]—pushed the planet into a **runaway climate catastrophe** before accidentally finishing themselves off with a rushed geo-engineering fix. Commonly [[The Builders\|The Builders]] is used to refer to the human ancestry from 20+ thousand years ago on Farathin, however [[The Builders\|The Builders]] were a mix of both Humans and Orcs, with the most obvious ruins being mostly Human creations only achievable with the help of the Orcs' magical prowess. 
+[[06_Peoples/The Builders (Era 0)\|The Builders]]—a hyper-advanced civilisation that deeply understood [[05_Magic/Sintering (Magic System)\|matter-to-energy conversion]]—pushed the planet into a **runaway climate catastrophe** before accidentally finishing themselves off with a rushed geo-engineering fix. Commonly [[The Builders\|The Builders]] is used to refer to the human ancestry from 20+ thousand years ago on Farathin, however [[The Builders\|The Builders]] were a mix of both Humans and Orcs, with the most obvious ruins being mostly Human creations only achievable with the help of the Orcs' magical prowess. 
 
 ## Sequence of Collapse
 1. **First Blow — Runaway Greenhouse:** Casting-advanced technological leaps started global warming with mass fuel burning and [[Casting Refinement\|Casting Refinement]] to create great cities, machines and magical marvels. By the time they knew something was wrong it was too late, and a runaway greenhouse effect triggered mega-droughts, dead zones, and hyper-storms, shattering cities and wiping out huge portions of the population.
